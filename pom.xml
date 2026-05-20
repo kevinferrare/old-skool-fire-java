@@ -36,7 +36,7 @@
     </repository>
   </distributionManagement>
   <properties>
-    <junit.version>5.11.4</junit.version>
+    <junit.version>6.1.0</junit.version>
     <git.repository>kevinferrare/old-skool-fire-java</git.repository>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
